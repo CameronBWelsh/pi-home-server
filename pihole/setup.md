@@ -19,8 +19,12 @@ Installer options selected:
 ## Configuration
 
 ### DNS Configuration
-
+Configured the DNS server on my desktop pc and Macbook to be the IP of my Raspberry Pi
 
 ## Verification
+- Admin dashboard accessible
+- 2 active clients visible (pc and Macbook)
+- Query log showing requests from both devices
+- Query log showing blocked requests
 
 ## Troubleshooting
