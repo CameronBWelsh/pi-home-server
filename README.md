@@ -25,6 +25,7 @@ This project documents configuring a Raspberry Pi 3A+ as a home server. The goal
 - Configure WireGuard for secure remote access
 - Gain experience with networking, including concepts like DNS and VPNs
 - Host and deploy the back end of a personal web project
+- Learn and use docker containers to run applications on the Pi
 
 ## Setup
 1. Flashed Raspberry Pi OS Lite via Raspberry Pi Imager
