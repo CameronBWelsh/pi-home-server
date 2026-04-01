@@ -55,5 +55,9 @@ Config contents:
 Set up port forwarding on my router using Xfinity app to forward incoming UDP traffic on port 51820 to my Pi at 10.0.0.150
 
 ## Verification
+- WireGuard service confirmed to be running with 'sudo wg'
+- Listening on port 51820
+- Phone connected successfully through WireGuard tunnel
+- Pi-hole dashboard accessible over tunnel
 
 ## Troubleshooting
