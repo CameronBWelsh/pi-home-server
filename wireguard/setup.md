@@ -14,7 +14,7 @@ sudo apt install wireguard -y
 Generated server public and private keys using WireGuard's key gen tool
 
 ## Server Configuration
-Created thw WireGuard server config file at /etc/wireguard/wg0.conf
+Created the WireGuard server config file
 
 Config contents:
 ```
@@ -26,8 +26,33 @@ PrivateKey = supersecretprivatekey
 PostUp = iptables -A FORWARD -i wg0 -j ACCEPT; iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
 PostDown = iptables -D FORWARD -i wg0 -j ACCEPT; iptables -t nat -D POSTROUTING -o eth0 -j MASQUERADE
 ```
-Enabled IP forwarding so the PI can pass packets between tje VPN and home network
+Also enabled IP forwarding so the PI can pass packets between the VPN and home network
+
+## Client Configurations
+### Phone
+Created WireGuard config file for my phone
+
+Config contents:
+```
+[Interface]
+PrivateKey = anothersupersecretprivatekey
+Address = 10.8.0.2/24
+DNS = 10.0.0.150
+
+[Peer]
+PublicKey = publickey
+Endpoint = publicIP
+AllowedIPs = 0.0.0.0/0
+PersistentKeepalive = 25
+```
+
+### Laptop
+Created WireGuard config file for my Macbook
+
+Config contents:
+
 ## Port Forwarding
+Set up port forwarding on my router using Xfinity app to forward incoming UDP traffic on port 51820 to my Pi at 10.0.0.150
 
 ## Verification
 
