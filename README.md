@@ -16,8 +16,8 @@ This project documents configuring a Raspberry Pi 3A+ as a home server. The goal
 - Static IP configured via nmcli
 
 **Services**
-- (planned) Pi-hole
-- (planned) WireGuard VPN
+- Pi-hole
+- WireGuard VPN
 - (planned) Hosting backend of a website
 
 ## Project Goals
